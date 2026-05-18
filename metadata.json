@@ -1,0 +1,6 @@
+{
+  "name": "K&U Technologies",
+  "description": "Professional corporate website for K&U Technologies featuring product catalog, services, and inquiry management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
